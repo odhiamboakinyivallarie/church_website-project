@@ -1,0 +1,253 @@
+nav{
+background-color: rosybrown;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+nav ul{
+display: flex;
+list-style-type: none;
+
+}
+nav ul li{
+margin: 0 20px 0 20px;
+
+}
+nav ul li a{
+
+text-decoration: none;
+color: black;
+font-weight: bold;
+font-size: 16px;
+    border-radius: 40px;
+}
+nav ul li a:hover{
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+
+}
+.hero-image{
+    background-image: url("https://cdn.pixabay.com/photo/2018/02/09/08/01/church-3141070_960_720.jpg");
+height: 500px;
+    background-size: cover;
+    background-position: center;
+    margin-top: 10px;
+}
+.hero-text{
+    text-align: center;
+    position: relative;
+    top: 50%;
+    font-size: 50px;
+    color: white;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+footer{
+    text-align: center;
+    background-color: rosybrown;
+    padding: 10px;
+
+}
+#content{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    line-height: 20px;
+    background-color: rosybrown;
+    border-radius: 10px;
+}
+
+/*About page styles starts here*/
+
+main{
+    background-color: beige;
+    padding: 22px;
+}
+
+.about-us h1{
+    text-align: center;
+    font-size: 33px;
+    color: rosybrown;
+}
+
+.about-us h1{
+    font-size: 24px;
+    color: rosybrown;
+    border-bottom: 2px solid rosybrown;
+
+}
+.about-us p{
+    font-family: Arial, Helvetica, sans-serif;
+color: black;
+    line-height: 1.8;
+}
+.about-us h2 {
+    text-align: center;
+    font-size: 33px;
+    color: rosybrown;
+}
+.about-us h2{
+    font-size: 24px;
+    color: rosybrown;
+    border-bottom: 2px solid rosybrown;
+}
+
+.about-us h3{
+    text-align: center;
+    font-size: 33px;
+    color: rosybrown;
+}
+.about-us h3{
+    font-size: 24px;
+    color: rosybrown;
+    border-bottom: 2px solid rosybrown;
+}
+
+/*start of contact page style*/
+.container{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+}
+.form{
+    flex: 1;
+    max-width: 400px;
+}
+.map{
+    flex: 1;
+}
+.map iframe{
+    width: 100%;
+    height: 250px;
+}
+.form-group{
+    margin-bottom: 20px;
+
+}
+input[type="text"],textarea{
+    width: 100%;
+    padding: 5px;
+}
+input[type="submit"]{
+    padding: 10px ;
+    background-color: blue;
+    color: azure;
+    border: none;
+}
+input[type="submit"]:hover {
+    transform:scale(1.05);
+}
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+main {
+    flex: 1;
+}
+/*table styles*/
+.table-container{
+    width: 800px;
+    margin: 20px;
+}
+table{
+    width: 100%;
+}
+thead th{
+    background: sandybrown;
+    color: black;
+    text-align: left;
+    padding: 3px;
+}
+tbody td{
+    background: bisque;
+    padding: 3px;
+}
+/*gallery page styles starts here*/
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 15px;
+}
+
+.gallery-container img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+
+}
+.gallery-container img:hover {
+    transform: scale(1.05);
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+main {
+    flex: 1;
+}
+
+.footer{
+    text-align: center;
+    background-color: rosybrown;
+    padding: 10px;
+
+}
+/*bootstrap page starts here*/
+.carousel-item {
+    height: 100%;
+   width: 100%;
+    transition: transform 1s ease, opacity 1s ease;
+
+}
+.carousel-item img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    object-position: center;
+    display: block;
+    transform: scale(1.2);
+    transition: transform 8s ease;
+
+}
+.carousel-item::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 1;
+
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 20px 10px;
+    border-radius: 40px;
+    position: relative;
+    z-index: 2;
+
+}
+.carousel-inner {
+    height: 100vh;
+    overflow: hidden;
+}
+.carousel-item.active img {
+    transform: scale(1);
+}
+
+
+
+
+
+
